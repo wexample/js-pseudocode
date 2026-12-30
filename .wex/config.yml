@@ -6,7 +6,7 @@ git:
 global:
   name: js-pseudocode
   type: app
-  version: 0.1.49
+  version: 0.1.50
 wex:
   migration: 1
   version: 6.0.179
