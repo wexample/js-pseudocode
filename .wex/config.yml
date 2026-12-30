@@ -4,7 +4,7 @@ domains: []
 git:
   publication_strategy: main_push
 global:
-  name: js_pseudocode
+  name: js-pseudocode
   type: app
   version: 0.1.49
 wex:
